@@ -153,6 +153,8 @@ export interface The10_APIShipIDS {
   '574'?: number
   '593'?: number
   '656'?: number
+  '755'?: number
+  '757'?: number
   '902'?: number
   '911'?: number
   '916'?: number
@@ -207,6 +209,9 @@ export interface The106_APIShipIDS {
   '750'?: number
   '751'?: number
   '753'?: number
+  '755'?: number
+  '756'?: number
+  '757'?: number
   '894'?: number
   '899'?: number
   '911'?: number
@@ -216,6 +221,7 @@ export interface The106_APIShipIDS {
   '961'?: number
   '975'?: number
   '979'?: number
+  '980'?: number
   '986'?: number
   '987'?: number
 }
@@ -273,6 +279,10 @@ export interface The12_APIShipIDS {
   '751'?: number
   '752'?: number
   '753'?: number
+  '754'?: number
+  '755'?: number
+  '756'?: number
+  '757'?: number
   '911'?: number
   '916'?: number
   '954'?: number
@@ -361,6 +371,7 @@ export interface The45_APIShipIDS {
   '145'?: number
   '564'?: number
   '648'?: number
+  '757': number
   '902': number
   '961': number
   '982': number
@@ -585,6 +596,9 @@ export interface APIMstEquipShip {
   '751': The100
   '752': The100
   '753': The131
+  '755': The100
+  '756': The100
+  '757': The100
   '877': The877
   '878': The100
   '879': The131
@@ -623,6 +637,7 @@ export interface APIMstEquipShip {
   '975': The100
   '978': The100
   '979': The100
+  '980': The100
   '981': The100
   '982': The100
   '983': The100
@@ -1281,7 +1296,6 @@ export interface APIMstShipgraph {
 export interface APIMstShipupgrade {
   api_arms_mat_count: number
   api_aviation_mat_count: number
-  api_boiler_count?: number
   api_catapult_count: number
   api_current_ship_id: number
   api_drawing_count: number

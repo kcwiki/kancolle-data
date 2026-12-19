@@ -41,13 +41,13 @@
     "20": true,
     "21": true,
     "23": true,
-    "24": "Only: Amagiri Kai Ni D, Amatsukaze Kai Ni, Arare Kai Ni, Arashio Kai Ni, Ariake Kai, Asashio Kai Ni D, Fubuki Kai San/Go (Type 6), Fumizuki Kai Ni, Harusame Kai Ni, Hatsushimo Kai Ni, Hatsuyuki Kai Ni, Hayashimo Kai Ni, Hayashio Kai/Ni, Isonami Kai Ni, Kasumi Kai Ni/B, Kawakaze Kai Ni, Kisaragi Kai Ni, Kiyoshimo Kai Ni D, Makigumo Kai Ni, Michishio Kai Ni, Mikazuki Kai, Miyuki Kai Ni, Murasame Kai Ni, Mutsuki Kai Ni, Ooshio Kai Ni, Sagiri Kai Ni, Satsuki Kai Ni, Shirayuki Kai Ni, Suzunami Kai Ni/Ho, Takanami Kai Ni Tei, Tamanami Kai/Ni, Tanikaze D Kai, Ume Kai, Umikaze Kai Ni, Uranami Kai Ni, Verniy, Yamakaze Kai Ni D, Yuugure Kai",
+    "24": "Only: Amagiri Kai Ni D, Amatsukaze Kai Ni, Arare Kai Ni, Arashi Kai Shuu, Arashio Kai Ni, Ariake Kai, Asashio Kai Ni D, Fubuki Kai San/Go (Type 6), Fumizuki Kai Ni, Hagikaze Kai Tei, Harusame Kai Ni, Hatsushimo Kai Ni, Hatsuyuki Kai Ni, Hayashimo Kai Ni, Hayashio Kai/Ni, Isonami Kai Ni, Kasumi Kai Ni/B, Kawakaze Kai Ni, Kisaragi Kai Ni, Kiyoshimo Kai Ni D, Makigumo Kai Ni, Michishio Kai Ni, Mikazuki Kai, Miyuki Kai Ni, Murasame Kai Ni, Mutsuki Kai Ni, Ooshio Kai Ni, Sagiri Kai Ni, Samidare Kai Ho, Satsuki Kai Ni, Shirayuki Kai Ni, Suzunami Kai Ni/Ho, Takanami Kai Ni Tei, Tamanami Kai/Ni, Tanikaze D Kai, Tokitsukaze Kai Ni, Ume Kai, Umikaze Kai Ni, Uranami Kai Ni, Verniy, Yamakaze Kai Ni D, Yuugure Kai",
     "25": "Only: Samuel B. Roberts Mk.II, Visby Kai",
-    "27": "Only: Akizuki-class Kai/Ni, Amatsukaze Kai Ni, Fletcher Mk.II, Hatsuyuki Kai Ni, Hayashio Kai Ni, Kagerou Kai Ni, Kuroshio Kai Ni, Mogador Kai, Oyashio Kai Ni, Shigure Kai San, Shiranui Kai Ni, Tanikaze D Kai, Urakaze D Kai, Verniy, Vautour Kai, Yukikaze Kai Ni, Yuugumo-class Kai Ni/D/Ho, Z1-class Zwei",
+    "27": "Only: Arashi Kai Shuu, Akizuki-class Kai/Ni, Amatsukaze Kai Ni, Fletcher Mk.II, Hagikaze Kai Tei, Hatsuyuki Kai Ni, Hayashio Kai Ni, Kagerou Kai Ni, Kuroshio Kai Ni, Mogador Kai, Oyashio Kai Ni, Samidare Kai Ho, Shigure Kai San, Shiranui Kai Ni, Tanikaze D Kai, Tokitsukaze Kai Ni, Urakaze D Kai, Vautour Kai, Verniy, Yukikaze Kai Ni, Yuugumo-class Kai Ni/D/Ho, Z1-class Zwei",
     "29": true,
     "30": true,
     "33": true,
-    "34": "Only: Akizuki-class base/Kai/Ni, Dan Yang, Fletcher Kai Mod.2/Mk.II, Fubuki Kai San/Go (Type 6), Harusame Kai Ni, Hatsushimo Kai Ni, Hayanami Kai Ni, Hayashio Kai/Ni, Kasumi Kai Ni, Murasame Kai Ni, Naganami Kai Ni/Ho, Sagiri Kai Ni, Shigure Kai San, Shiranui Kai Ni, Shiratsuyu Kai Ni, Shirayuki Kai Ni, Takanami Kai Ni/Tei, Tamanami Kai Ni, Umikaze Kai Ni, Vautour Kai, Visby base/Kai, Yamakaze Kai Ni D, Yukikaze Kai Ni, Yuugumo Kai Ni",
+    "34": "Only: Akizuki-class base/Kai/Ni, Dan Yang, Fletcher Kai Mod.2/Mk.II, Fubuki Kai San/Go (Type 6), Hagikaze Kai Tei, Harusame Kai Ni, Hatsushimo Kai Ni, Hayanami Kai Ni, Hayashio Kai/Ni, Kasumi Kai Ni, Murasame Kai Ni, Naganami Kai Ni/Ho, Sagiri Kai Ni, Shigure Kai San, Shiranui Kai Ni, Shiratsuyu Kai Ni, Shirayuki Kai Ni, Takanami Kai Ni/Tei, Tamanami Kai Ni, Umikaze Kai Ni, Vautour Kai, Visby base/Kai, Yamakaze Kai Ni D, Yukikaze Kai Ni, Yuugumo Kai Ni",
     "36": true,
     "37": true,
     "39": true,
@@ -56,7 +56,7 @@
     "46": "Only: Amagiri Kai Ni D, Arare Kai Ni, Arashio Kai Ni, Asashimo Kai Ni, Asashio Kai Ni D, Fubuki Kai San Go (Type 6), Fujinami Kai Ni, Fumizuki Kai Ni, Hamanami Kai Ni, Hayanami Kai Ni, Hayashio Kai Ni, Isonami Kai Ni, Kasumi Kai Ni/B, Kazagumo Kai Ni, Kiyoshimo Kai Ni D, Kuroshio Kai Ni, Michishio Kai Ni, Naganami Kai Ni Ho, Okinami Kai Ni, Ooshio Kai Ni, Oyashio Kai Ni, Satsuki Kai Ni, Shigure Kai San, Shiratsuyu Kai Ni, Tamanami Kai Ni, Umikaze Kai Ni, Urakaze D Kai, Uranami Kai Ni, Verniy, Yamakaze Kai Ni/D, Yukikaze Kai Ni",
     "54": true,
     "FuMO25 Radar": "Only: Akizuki-class base/Kai/Ni, Hatsushimo Kai Ni, Kasumi Kai Ni B, Mogador Kai, Z1-class Zwei",
-    "Arctic Camouflage (+ Arctic Equipment)": "Only: Akizuki-class Kai/Ni, Amatsukaze Kai Ni, Fletcher Mk.II, Hatsuyuki Kai Ni, Hayashimo Kai Ni, Hayashio Kai Ni, Kagerou Kai Ni, Kuroshio Kai Ni, Mogador Kai Oyashio Kai Ni, Shigure Kai San, Shiranui Kai Ni, Tanikaze D Kai, Tashkent base/Kai, Urakaze D Kai, Verniy, Yukikaze Kai Ni, Yuugumo-class Kai Ni/D/Ho, Z1-class Zwei"
+    "Arctic Camouflage (+ Arctic Equipment)": "Only: Arashi Kai Shuu, Akizuki-class Kai/Ni, Amatsukaze Kai Ni, Fletcher Mk.II, Hagikaze Kai Tei, Hatsuyuki Kai Ni, Hayashimo Kai Ni, Hayashio Kai Ni, Kagerou Kai Ni, Kuroshio Kai Ni, Mogador Kai Oyashio Kai Ni, Samidare Kai Ho, Shigure Kai San, Shiranui Kai Ni, Tanikaze D Kai, Tashkent base/Kai, Tokitsukaze Kai Ni, Urakaze D Kai, Vautour Kai, Verniy, Yukikaze Kai Ni, Yuugumo-class Kai Ni/D/Ho, Z1-class Zwei"
   },
   "3": {
     "1": true,

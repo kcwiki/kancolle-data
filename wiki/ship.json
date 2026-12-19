@@ -3179,12 +3179,12 @@
     "_remodel_equipment": [
       {
         "count": 2,
-        "level": 10,
-        "name": "Skilled Lookouts"
+        "equipment": "Skilled Lookouts",
+        "stars": 10
       },
       {
-        "level": 4,
-        "name": "Type 21 Air Radar"
+        "equipment": "Type 21 Air Radar",
+        "stars": 4
       }
     ],
     "_remodel_from": "Aoba/Kai",
@@ -3608,6 +3608,7 @@
     "_firepower_max": 29,
     "_firepower_mod": false,
     "_fuel": 15,
+    "_get_message": "や！　陽炎型駆逐艦、十六番艦、嵐だ！<br>司令、よろしくな！　逢えて嬉しいぜ！",
     "_hp": 16,
     "_hp_max": 34,
     "_id": 254,
@@ -3636,6 +3637,7 @@
     "_true_id": false,
     "_type": 2,
     "_voice_actor": "Kayano Ai",
+    "_voice_flag": 1,
     "_wikipedia": "Japanese destroyer Arashi",
     "_full_name": "Arashi"
   },
@@ -3694,7 +3696,7 @@
     "_remodel_from": "Arashi/",
     "_remodel_level": 35,
     "_remodel_steel": 110,
-    "_remodel_to": false,
+    "_remodel_to": "Arashi/Kai Shuu",
     "_scrap_ammo": 2,
     "_scrap_baux": false,
     "_scrap_fuel": 1,
@@ -3706,8 +3708,98 @@
     "_torpedo_mod": 1,
     "_true_id": 1434,
     "_type": 2,
+    "_voice_flag": 3,
     "_full_name": "Arashi Kai",
     "_implementation_date": [2015, 11, 18],
+    "_voice_actor": "Kayano Ai",
+    "_artist": "Konishi",
+    "_availability": ["event_drop", "drop"],
+    "_wikipedia": "Japanese destroyer Arashi",
+    "_build_time": 24
+  },
+  "Arashi Kai Shuu": {
+    "_aa": 36,
+    "_aa_max": 53,
+    "_aa_mod": 2,
+    "_ammo": 20,
+    "_api_id": 755,
+    "_armor": 25,
+    "_armor_max": 51,
+    "_armor_mod": 1,
+    "_asw": 31,
+    "_asw_max": 72,
+    "_class": "Kagerou",
+    "_class_number": 16,
+    "_equipment": [
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      }
+    ],
+    "_evasion": 46,
+    "_evasion_max": 88,
+    "_firepower": 38,
+    "_firepower_max": 68,
+    "_firepower_mod": 2,
+    "_fuel": 15,
+    "_hp": 33,
+    "_hp_max": 50,
+    "_id": 1434,
+    "_implementation_date": [2026, 12, 18],
+    "_japanese_name": "嵐改襲",
+    "_los": 10,
+    "_los_max": 42,
+    "_luck": 18,
+    "_luck_max": 91,
+    "_luck_mod": false,
+    "_name": "Arashi",
+    "_range": 1,
+    "_rarity": 7,
+    "_reading": "あらしかいしゅう",
+    "_remodel_ammo": 480,
+    "_remodel_arsenal": 2,
+    "_remodel_construction_material": 16,
+    "_remodel_development_material": 32,
+    "_remodel_equipment": [
+      {
+        "equipment": "Type 22 Surface Radar",
+        "stars": 4
+      },
+      {
+        "count": 2,
+        "equipment": "12.7cm Twin Gun Mount Model C Kai 2",
+        "stars": 4
+      }
+    ],
+    "_remodel_from": "Arashi/Kai",
+    "_remodel_level": 74,
+    "_remodel_steel": 440,
+    "_remodel_to": false,
+    "_scrap_ammo": 2,
+    "_scrap_baux": 1,
+    "_scrap_fuel": 1,
+    "_scrap_steel": 10,
+    "_speed": 10,
+    "_suffix": "Kai Shuu",
+    "_torpedo": 43,
+    "_torpedo_max": 83,
+    "_torpedo_mod": 2,
+    "_true_id": 1755,
+    "_type": 2,
+    "_voice_flag": 3,
+    "_full_name": "Arashi Kai Shuu",
     "_voice_actor": "Kayano Ai",
     "_artist": "Konishi",
     "_availability": ["event_drop", "drop"],
@@ -13626,6 +13718,7 @@
     "_firepower_max": 30,
     "_firepower_mod": false,
     "_fuel": 15,
+    "_get_message": "陽炎型駆逐艦、十七番艦、萩風。参りました。<br>司令、ご指示をお願いします。",
     "_hp": 16,
     "_hp_max": 34,
     "_id": 255,
@@ -13654,6 +13747,7 @@
     "_true_id": false,
     "_type": 2,
     "_voice_actor": "Hayami Saori",
+    "_voice_flag": 1,
     "_wikipedia": "Japanese destroyer Hagikaze",
     "_full_name": "Hagikaze"
   },
@@ -13712,7 +13806,7 @@
     "_remodel_from": "Hagikaze/",
     "_remodel_level": 35,
     "_remodel_steel": 110,
-    "_remodel_to": false,
+    "_remodel_to": "Hagikaze/Kai Tei",
     "_scrap_ammo": 2,
     "_scrap_baux": false,
     "_scrap_fuel": 1,
@@ -13724,8 +13818,97 @@
     "_torpedo_mod": 1,
     "_true_id": 1435,
     "_type": 2,
+    "_voice_flag": 3,
     "_full_name": "Hagikaze Kai",
     "_implementation_date": [2015, 11, 18],
+    "_voice_actor": "Hayami Saori",
+    "_artist": "Konishi",
+    "_availability": ["event_reward", "drop"],
+    "_wikipedia": "Japanese destroyer Hagikaze",
+    "_build_time": 24
+  },
+  "Hagikaze Kai Tei": {
+    "_aa": 36,
+    "_aa_max": 56,
+    "_aa_mod": 2,
+    "_ammo": 20,
+    "_api_id": 756,
+    "_armor": 25,
+    "_armor_max": 52,
+    "_armor_mod": 1,
+    "_asw": 30,
+    "_asw_max": 71,
+    "_class": "Kagerou",
+    "_class_number": 17,
+    "_equipment": [
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      }
+    ],
+    "_evasion": 46,
+    "_evasion_max": 89,
+    "_firepower": 32,
+    "_firepower_max": 62,
+    "_firepower_mod": 2,
+    "_fuel": 15,
+    "_hp": 33,
+    "_hp_max": 50,
+    "_id": 1435,
+    "_implementation_date": [2026, 12, 18],
+    "_japanese_name": "萩風改偵",
+    "_los": 16,
+    "_los_max": 60,
+    "_luck": 18,
+    "_luck_max": 91,
+    "_luck_mod": false,
+    "_name": "Hagikaze",
+    "_range": 1,
+    "_rarity": 7,
+    "_reading": "はぎかぜかいてい",
+    "_remodel_ammo": 440,
+    "_remodel_arsenal": 2,
+    "_remodel_construction_material": 16,
+    "_remodel_development_material": 32,
+    "_remodel_equipment": [
+      {
+        "equipment": "Type 22 Surface Radar",
+        "stars": 4
+      },
+      {
+        "equipment": "Type 13 Air Radar",
+        "stars": 8
+      }
+    ],
+    "_remodel_from": "Hagikaze/Kai",
+    "_remodel_level": 74,
+    "_remodel_steel": 480,
+    "_remodel_to": false,
+    "_scrap_ammo": 2,
+    "_scrap_baux": 1,
+    "_scrap_fuel": 1,
+    "_scrap_steel": 10,
+    "_speed": 10,
+    "_suffix": "Kai Tei",
+    "_torpedo": 40,
+    "_torpedo_max": 86,
+    "_torpedo_mod": 2,
+    "_true_id": 1756,
+    "_type": 2,
+    "_voice_flag": 3,
+    "_full_name": "Hagikaze Kai Tei",
     "_voice_actor": "Hayami Saori",
     "_artist": "Konishi",
     "_availability": ["event_reward", "drop"],
@@ -21930,6 +22113,7 @@
     "_firepower_max": 9,
     "_firepower_mod": false,
     "_fuel": 10,
+    "_get_message": "こんにちは！ 伊五十八です。<br>ゴーヤって呼んでもいいよ！苦くなんかないよぉ！",
     "_hp": 14,
     "_hp_max": 19,
     "_id": 127,
@@ -21942,7 +22126,7 @@
     "_luck_max": 79,
     "_luck_mod": false,
     "_name": "I-58",
-    "_nick": "Goya",
+    "_nick": "Gouya",
     "_range": 1,
     "_rarity": 4,
     "_reading": "い58",
@@ -21961,6 +22145,7 @@
     "_true_id": false,
     "_type": 13,
     "_voice_actor": "Nakajima Megumi",
+    "_voice_flag": 3,
     "_wikipedia": "Japanese submarine I-58 (1943)",
     "_full_name": "I-58"
   },
@@ -22006,7 +22191,7 @@
     "_luck_max": 79,
     "_luck_mod": false,
     "_name": "I-58",
-    "_nick": "Goya",
+    "_nick": "Gouya",
     "_range": 1,
     "_rarity": 5,
     "_reading": "い58かい",
@@ -22018,7 +22203,7 @@
     "_remodel_from": "I-58/",
     "_remodel_level": 50,
     "_remodel_steel": 140,
-    "_remodel_to": false,
+    "_remodel_to": "I-58/Kai Shou",
     "_scrap_ammo": 2,
     "_scrap_baux": 2,
     "_scrap_fuel": 1,
@@ -22030,8 +22215,95 @@
     "_torpedo_mod": 2,
     "_true_id": 1499,
     "_type": 14,
+    "_voice_flag": 3,
     "_full_name": "I-58 Kai",
     "_implementation_date": [2013, 8, 1],
+    "_voice_actor": "Nakajima Megumi",
+    "_artist": "Shobon",
+    "_availability": ["drop", "event_drop"],
+    "_wikipedia": "Japanese submarine I-58 (1943)",
+    "_build_time": 22
+  },
+  "I-58 Kai Shou": {
+    "_aa": 0,
+    "_aa_max": false,
+    "_aa_mod": 1,
+    "_ammo": 25,
+    "_api_id": 754,
+    "_armor": 6,
+    "_armor_max": 20,
+    "_armor_mod": false,
+    "_asw": 0,
+    "_asw_max": false,
+    "_class": "Junsen Type B Kai Ni",
+    "_class_number": 3,
+    "_equipment": [
+      {
+        "equipment": false,
+        "size": 1
+      },
+      {
+        "equipment": false,
+        "size": 1
+      },
+      {
+        "equipment": false,
+        "size": 1
+      }
+    ],
+    "_evasion": 17,
+    "_evasion_max": 53,
+    "_firepower": 6,
+    "_firepower_max": 11,
+    "_firepower_mod": false,
+    "_fuel": 15,
+    "_hp": 21,
+    "_hp_max": 27,
+    "_id": 1499,
+    "_implementation_date": [2026, 12, 18],
+    "_japanese_name": "伊58改哨",
+    "_japanese_nick": "ゴーヤ",
+    "_los": 17,
+    "_los_max": 43,
+    "_luck": 58,
+    "_luck_max": 108,
+    "_luck_mod": false,
+    "_name": "I-58",
+    "_nick": "Gouya",
+    "_range": 1,
+    "_rarity": 6,
+    "_reading": "い58かいしょう",
+    "_remodel_ammo": 380,
+    "_remodel_arsenal": 2,
+    "_remodel_construction_material": 20,
+    "_remodel_development_material": 20,
+    "_remodel_equipment": [
+      {
+        "count": 2,
+        "equipment": "Submarine Radar & Waterproof Telescope"
+      },
+      {
+        "equipment": "Type 0 Small Reconnaissance Seaplane",
+        "stars": 4
+      }
+    ],
+    "_remodel_from": "I-58/Kai",
+    "_remodel_level": 84,
+    "_remodel_steel": 480,
+    "_remodel_to": false,
+    "_scrap_ammo": 2,
+    "_scrap_baux": 2,
+    "_scrap_fuel": 2,
+    "_scrap_steel": 2,
+    "_speed": 5,
+    "_suffix": "Kai Shou",
+    "_torpedo": 49,
+    "_torpedo_max": 89,
+    "_torpedo_mod": 2,
+    "_true_id": 1754,
+    "_type": 14,
+    "_voice_flag": 3,
+    "_full_name": "I-58 Kai Shou",
     "_voice_actor": "Nakajima Megumi",
     "_artist": "Shobon",
     "_availability": ["drop", "event_drop"],
@@ -46733,6 +47005,7 @@
     "_firepower_max": 29,
     "_firepower_mod": false,
     "_fuel": 15,
+    "_get_message": "五月雨っていいます！よろしくお願いします。<br>護衛任務はお任せください！",
     "_hp": 16,
     "_hp_max": 32,
     "_id": 83,
@@ -46761,6 +47034,7 @@
     "_true_id": false,
     "_type": 2,
     "_voice_actor": "Taneda Risa",
+    "_voice_flag": 0,
     "_wikipedia": "Japanese destroyer Samidare (1935)",
     "_full_name": "Samidare"
   },
@@ -46819,7 +47093,7 @@
     "_remodel_from": "Samidare/",
     "_remodel_level": 20,
     "_remodel_steel": 100,
-    "_remodel_to": false,
+    "_remodel_to": "Samidare/Kai Ho",
     "_scrap_ammo": 2,
     "_scrap_baux": false,
     "_scrap_fuel": 1,
@@ -46831,8 +47105,95 @@
     "_torpedo_mod": 1,
     "_true_id": 1346,
     "_type": 2,
+    "_voice_flag": 1,
     "_full_name": "Samidare Kai",
     "_implementation_date": [2013, 4, 23],
+    "_voice_actor": "Taneda Risa",
+    "_artist": "Amamiya Chiharu",
+    "_availability": ["drop"],
+    "_wikipedia": "Japanese destroyer Samidare (1935)",
+    "_build_time": 22
+  },
+  "Samidare Kai Ho": {
+    "_aa": 40,
+    "_aa_max": 62,
+    "_aa_mod": 1,
+    "_ammo": 20,
+    "_api_id": 757,
+    "_armor": 22,
+    "_armor_max": 50,
+    "_armor_mod": 1,
+    "_asw": 28,
+    "_asw_max": 63,
+    "_class": "Shiratsuyu",
+    "_class_number": 6,
+    "_equipment": [
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      },
+      {
+        "equipment": false,
+        "size": 0
+      }
+    ],
+    "_evasion": 46,
+    "_evasion_max": 90,
+    "_firepower": 25,
+    "_firepower_max": 55,
+    "_firepower_mod": 1,
+    "_fuel": 15,
+    "_hp": 31,
+    "_hp_max": 49,
+    "_id": 1346,
+    "_implementation_date": [2026, 12, 18],
+    "_japanese_name": "五月雨改補",
+    "_los": 8,
+    "_los_max": 41,
+    "_luck": 20,
+    "_luck_max": 80,
+    "_luck_mod": false,
+    "_name": "Samidare",
+    "_range": 1,
+    "_rarity": 6,
+    "_reading": "さみだれかいほ",
+    "_remodel_ammo": 270,
+    "_remodel_arsenal": 1,
+    "_remodel_construction_material": 27,
+    "_remodel_development_material": 27,
+    "_remodel_equipment": [
+      {
+        "count": 3,
+        "equipment": "25mm Triple Autocannon Mount",
+        "stars": 2
+      }
+    ],
+    "_remodel_from": "Samidare/Kai",
+    "_remodel_level": 57,
+    "_remodel_report": 1,
+    "_remodel_steel": 170,
+    "_remodel_to": false,
+    "_scrap_ammo": 2,
+    "_scrap_baux": false,
+    "_scrap_fuel": 1,
+    "_scrap_steel": 10,
+    "_speed": 10,
+    "_suffix": "Kai Ho",
+    "_torpedo": 41,
+    "_torpedo_max": 81,
+    "_torpedo_mod": 2,
+    "_true_id": 1757,
+    "_type": 2,
+    "_voice_flag": 1,
+    "_full_name": "Samidare Kai Ho",
     "_voice_actor": "Taneda Risa",
     "_artist": "Amamiya Chiharu",
     "_availability": ["drop"],
@@ -48290,12 +48651,12 @@
     "_remodel_development_material": 55,
     "_remodel_equipment": [
       {
-        "level": 10,
-        "name": "Skilled Lookouts"
+        "equipment": "Skilled Lookouts",
+        "stars": 10
       },
       {
-        "level": 4,
-        "name": "Type 22 Surface Radar"
+        "equipment": "Type 22 Surface Radar",
+        "stars": 4
       }
     ],
     "_remodel_from": "Sendai/Kai Ni",
@@ -53588,12 +53949,12 @@
     "_remodel_development_material": 36,
     "_remodel_equipment": [
       {
-        "level": 10,
-        "name": "Skilled Lookouts"
+        "equipment": "Skilled Lookouts",
+        "stars": 10
       },
       {
-        "level": 4,
-        "name": "Type 22 Surface Radar"
+        "equipment": "Type 22 Surface Radar",
+        "stars": 4
       }
     ],
     "_remodel_from": "Takanami/Kai Ni",
@@ -55473,6 +55834,7 @@
     "_firepower_max": 29,
     "_firepower_mod": false,
     "_fuel": 15,
+    "_get_message": "陽炎型駆逐艦十番艦。<br>時津風……出るよ。",
     "_hp": 16,
     "_hp_max": 34,
     "_id": 186,
@@ -55501,6 +55863,7 @@
     "_true_id": false,
     "_type": 2,
     "_voice_actor": "Fujita Saki",
+    "_voice_flag": 1,
     "_wikipedia": "Japanese destroyer Tokitsukaze (1939)",
     "_full_name": "Tokitsukaze"
   },
@@ -55559,7 +55922,7 @@
     "_remodel_from": "Tokitsukaze/",
     "_remodel_level": 30,
     "_remodel_steel": 120,
-    "_remodel_to": false,
+    "_remodel_to": "Tokitsukaze/Kai Ni",
     "_scrap_ammo": 2,
     "_scrap_baux": false,
     "_scrap_fuel": 1,
@@ -55571,8 +55934,89 @@
     "_torpedo_mod": 1,
     "_true_id": 1415,
     "_type": 2,
+    "_voice_flag": 3,
     "_full_name": "Tokitsukaze Kai",
     "_implementation_date": [2014, 8, 8],
+    "_voice_actor": "Fujita Saki",
+    "_artist": "Shizuma Yoshinori",
+    "_availability": ["drop", "event_reward"],
+    "_wikipedia": "Japanese destroyer Tokitsukaze (1939)",
+    "_build_time": 24
+  },
+  "Tokitsukaze Kai Ni": {
+    "_aa": 38,
+    "_aa_max": 78,
+    "_aa_mod": 2,
+    "_ammo": 20,
+    "_api_id": 980,
+    "_armor": 15,
+    "_armor_max": 51,
+    "_armor_mod": 2,
+    "_asw": 27,
+    "_asw_max": 65,
+    "_class": "Kagerou",
+    "_class_number": 10,
+    "_display_class": "Renovated Kagerou",
+    "_equipment": [
+      {
+        "equipment": "12.7cm Twin Gun Mount Model C Kai 2",
+        "size": 0,
+        "stars": 7
+      },
+      {
+        "equipment": "61cm Quadruple (Oxygen) Torpedo Mount",
+        "size": 0,
+        "stars": 7
+      },
+      {
+        "equipment": "Type 13 Air Radar",
+        "size": 0,
+        "stars": 7
+      }
+    ],
+    "_evasion": 48,
+    "_evasion_max": 90,
+    "_firepower": 16,
+    "_firepower_max": 66,
+    "_firepower_mod": 2,
+    "_fuel": 20,
+    "_hp": 33,
+    "_hp_max": 52,
+    "_id": 580,
+    "_implementation_date": [2026, 12, 18],
+    "_japanese_name": "時津風改二",
+    "_los": 9,
+    "_los_max": 41,
+    "_luck": 14,
+    "_luck_max": 78,
+    "_luck_mod": false,
+    "_name": "Tokitsukaze",
+    "_range": 1,
+    "_rarity": 7,
+    "_reading": "ときつかぜかいに",
+    "_remodel_ammo": 460,
+    "_remodel_armament": 1,
+    "_remodel_arsenal": 1,
+    "_remodel_construction_material": 15,
+    "_remodel_development_material": 30,
+    "_remodel_from": "Tokitsukaze/Kai",
+    "_remodel_level": 88,
+    "_remodel_report": 1,
+    "_remodel_steel": 580,
+    "_remodel_to": false,
+    "_scrap_ammo": 3,
+    "_scrap_baux": false,
+    "_scrap_fuel": 1,
+    "_scrap_steel": 10,
+    "_speed": 10,
+    "_suffix": "Kai Ni",
+    "_torpedo": 30,
+    "_torpedo_max": 90,
+    "_torpedo_mod": 2,
+    "_true_id": false,
+    "_type": 2,
+    "_voice_flag": 3,
+    "_full_name": "Tokitsukaze Kai Ni",
     "_voice_actor": "Fujita Saki",
     "_artist": "Shizuma Yoshinori",
     "_availability": ["drop", "event_reward"],
@@ -60861,6 +61305,7 @@
     "_firepower_max": 129,
     "_firepower_mod": 7,
     "_fuel": 250,
+    "_get_message": "大和型戦艦、一番艦、大和。<br>推して参ります！",
     "_hp": 93,
     "_hp_max": 98,
     "_id": 131,
@@ -60889,6 +61334,7 @@
     "_true_id": false,
     "_type": 9,
     "_voice_actor": "Taketatsu Ayana",
+    "_voice_flag": 3,
     "_wikipedia": "Japanese battleship Yamato",
     "_full_name": "Yamato"
   },
@@ -60961,6 +61407,7 @@
     "_torpedo_mod": false,
     "_true_id": false,
     "_type": 9,
+    "_voice_flag": 3,
     "_full_name": "Yamato Kai",
     "_implementation_date": [2013, 8, 8],
     "_voice_actor": "Taketatsu Ayana",
@@ -61032,7 +61479,7 @@
     "_remodel_equipment": [
       {
         "count": 2,
-        "name": "New Model High Temperature High Pressure Boiler"
+        "equipment": "New Model High Temperature High Pressure Boiler"
       }
     ],
     "_remodel_from": "Yamato/Kai",
@@ -61995,12 +62442,12 @@
     "_remodel_development_material": 55,
     "_remodel_equipment": [
       {
-        "level": 10,
-        "name": "Skilled Lookouts"
+        "equipment": "Skilled Lookouts",
+        "stars": 10
       },
       {
-        "level": 4,
-        "name": "Type 21 Air Radar"
+        "equipment": "Type 21 Air Radar",
+        "stars": 4
       }
     ],
     "_remodel_from": "Yura/Kai Ni",

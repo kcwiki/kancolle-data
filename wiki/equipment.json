@@ -8944,7 +8944,7 @@
     "_firepower": false,
     "_icon": 5,
     "_id": 577,
-    "_improvements": false,
+    "_improvements": true,
     "_info": "大威力長射程を誇る、秘密兵器「九三式酸素魚雷」。<br>その必殺の酸素魚雷を四連装した水雷兵装の決定版、四連装【酸素魚雷】発射管、そのif調整最新改良型です。<br>調整を重ねた優秀な後期型酸素魚雷を、九二式四型をベースに防盾に装甲を施し、内部機構も一新した新型四連装魚雷発射管に搭載。<br>戦訓を取り入れ改良された、日本海軍駆逐艦部隊の最新の矛です。",
     "_info_en": "The secret weapon boasting immense power and long range, the \"Type 93 oxygen torpedo\".<br>This is the definitive quadruple-mount torpedo armament featuring the lethal Oxygen Torpedo, specifically, the quadruple [Oxygen Torpedo] launcher, in its latest \"what-if\" upgraded configuration.<br>These refined, high-performance late-model oxygen torpedoes are loaded into a new type of quadruple torpedo launcher, based on the Type 92 Model 4, which features an armored shield and a completely redesigned internal mechanism.<br>This is the latest spearhead of the Imperial Japanese Navy's destroyer force, improved by incorporating lessons learned in combat.",
     "_japanese_name": "61cm四連装(酸素)魚雷五型改三",
@@ -20378,7 +20378,7 @@
     "_firepower": false,
     "_icon": 5,
     "_id": 214,
-    "_improvements": false,
+    "_improvements": true,
     "_info": "潜水艦の艦首に装備する潜水艦専用兵装の改良後期型です。<br>水上艦搭載のものよりやや直径の小さい、必殺の潜水艦搭載酸素魚雷。<br>その無気泡発射管の改良後期型艦首6門と熟練の高いソナー員達の組み合わせは、高い攻撃力と生存性を潜水艦に付与します。",
     "_info_en": "The late-model, improved version of a sub-exclusive weapon fitted to a submarine's bow.<br>A highly accurate oxygen torpedo, slightly smaller in diameter than the ones carried by surface ships.<br>This combination of a set of six improved, later model torpedo tubes that don't leak air bubbles and a highly trained sonar crew give submarines high attack power and survivability.",
     "_japanese_name": "熟練聴音員+後期型艦首魚雷(6門)",
@@ -21235,45 +21235,7 @@
     "_firepower": 1,
     "_icon": 42,
     "_id": 210,
-    "_improvements": {
-      "_ammo": 90,
-      "_bauxite": 70,
-      "_fuel": 80,
-      "_products": {
-        "false": {
-          "0": {
-            "_development_material": 20,
-            "_development_material_x": 24,
-            "_equipment": {
-              "Type 22 Surface Radar": 2
-            },
-            "_improvement_material": 7,
-            "_improvement_material_x": 9
-          },
-          "6": {
-            "_development_material": 30,
-            "_development_material_x": 40,
-            "_equipment": {
-              "Skilled Lookouts": 1
-            },
-            "_improvement_material": 8,
-            "_improvement_material_x": 10
-          },
-          "_ships": {
-            "I-401/Kai": {
-              "Friday": false,
-              "Monday": true,
-              "Saturday": false,
-              "Sunday": false,
-              "Thursday": true,
-              "Tuesday": true,
-              "Wednesday": true
-            }
-          }
-        }
-      },
-      "_steel": 100
-    },
+    "_improvements": true,
     "_info": "潜水艦に搭載する、索敵及び水上偵察用装備です。<br>艦橋上部に集中装備する多数の優れた水防式望遠鏡と水上電探及び対空電探群によって、脅威の早期発見に努めます。",
     "_info_en": "Equipment that is mounted on submarines and used to search for enemies as well as to conduct surface reconnaissance.<br>Several excellent water-resistant telescopes that are primarily mounted on top of the bridge, surface radars and anti-air radars are used for attempts at early detection of threats or targets.",
     "_japanese_name": "潜水艦搭載電探&水防式望遠鏡",
@@ -25066,7 +25028,7 @@
     "_asw": 1,
     "_back": 1,
     "_bombing": 1,
-    "_buildable": false,
+    "_buildable": true,
     "_evasion": 1,
     "_firepower": false,
     "_flight_cost": 4,
